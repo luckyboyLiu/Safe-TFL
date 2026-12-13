@@ -1,7 +1,5 @@
 # The Boundary of Familiarity: Semantic Compression Limits Frequency-Based Input Optimization for Large Language Models
 
-Haoyue Liu, Yu Huo, Kun Zeng, Xiaoyu Ma, Xiaoying Tang
-
 Accepted at AAAI-27.
 
 **Extended version (main paper + technical appendix):** [Safe-TFL_full.pdf](Safe-TFL_full.pdf)
